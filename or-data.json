@@ -100,6 +100,38 @@
               "category": "Instruments & Trays",
               "note": "",
               "checked": false
+            },
+            {
+              "id": "id_sv04ytnvhr3",
+              "name": "5mm Trocars",
+              "qty": "2",
+              "category": "Cords & Disposables",
+              "note": "",
+              "checked": false
+            },
+            {
+              "id": "id_eapvt6svm89",
+              "name": "12mm Trocar",
+              "qty": "1",
+              "category": "Cords & Disposables",
+              "note": "",
+              "checked": false
+            },
+            {
+              "id": "id_q9m6yezvzgc",
+              "name": "Right Angle Grasper Inserts",
+              "qty": "2",
+              "category": "Instruments & Trays",
+              "note": "",
+              "checked": false
+            },
+            {
+              "id": "id_6il5321wqhu",
+              "name": "Stapler",
+              "qty": "1",
+              "category": "Instruments & Trays",
+              "note": "Blue Loads",
+              "checked": false
             }
           ]
         }
