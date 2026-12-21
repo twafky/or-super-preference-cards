@@ -10,139 +10,20 @@
     "OR 8"
   ],
   "activeDoctorId": "id_0q0o5xpfz8e",
-  "activeSurgeryId": "id_w7n5ycsfz8e",
+  "activeSurgeryId": "id_yhx68gjfz8e",
   "doctors": [
     {
       "id": "id_0q0o5xpfz8e",
       "name": "Dr. Ritchey",
       "surgeries": [
         {
-          "id": "id_w7n5ycsfz8e",
-          "name": "Laparoscopic Cholecystectomy",
-          "room": "OR 2",
-          "position": "Supine",
-          "scope": "30° 10mm Laparoscope",
-          "prepTime": "15 min setup",
-          "notes": "Prefers primary Media Tower at patient right shoulder with monitor arm extended toward surgeon on patient left. Keep Harmonic pedal at surgeon right foot.",
-          "layout": [
-            {
-              "id": "id_uhthc85fz8e",
-              "type": "orBed",
-              "label": "OR Bed",
-              "x": 5,
-              "y": 3,
-              "rotation": 0
-            },
-            {
-              "id": "id_7c1mq72fz8e",
-              "type": "mediaTower",
-              "label": "Media Tower",
-              "x": 8,
-              "y": 2,
-              "rotation": 270,
-              "armExtended": true,
-              "armAngle": -15
-            },
-            {
-              "id": "id_kfx8utnfz8e",
-              "type": "slaveMonitor",
-              "label": "Slave Monitor",
-              "x": 3,
-              "y": 2,
-              "rotation": 90
-            },
-            {
-              "id": "id_a2i8j56fz8e",
-              "type": "neptune",
-              "label": "Neptune",
-              "x": 8,
-              "y": 5,
-              "rotation": 0
-            },
-            {
-              "id": "id_j5wx4ghfz8e",
-              "type": "bovie",
-              "label": "Bovie",
-              "x": 8,
-              "y": 7,
-              "rotation": 0
-            },
-            {
-              "id": "id_3u6mwz9fz8e",
-              "type": "harmonic",
-              "label": "Harmonic",
-              "x": 3,
-              "y": 6,
-              "rotation": 0
-            },
-            {
-              "id": "id_csgs03yfz8e",
-              "type": "backTable",
-              "label": "Back Table",
-              "x": 4,
-              "y": 8,
-              "rotation": 0
-            }
-          ],
-          "checklist": [
-            {
-              "id": "id_x58eibyfz8e",
-              "name": "30° 10mm Laparoscope",
-              "qty": "1",
-              "category": "Scopes & Cameras",
-              "note": "Warm in scope warmer prior to incision",
-              "checked": false
-            },
-            {
-              "id": "id_765wqfvfz8e",
-              "name": "HD Camera Head & Light Cord",
-              "qty": "1",
-              "category": "Scopes & Cameras",
-              "note": "White balance on sterile field",
-              "checked": false
-            },
-            {
-              "id": "id_wwcnnnzfz8e",
-              "name": "Insufflation Tubing (Heated)",
-              "qty": "1",
-              "category": "Cords & Disposables",
-              "note": "Verify CO2 tank > 50%",
-              "checked": false
-            },
-            {
-              "id": "id_k4pmq2ifz8e",
-              "name": "Neptune Manifold & Tubing",
-              "qty": "1",
-              "category": "Towers & Energy",
-              "note": "Check smoke evac filter",
-              "checked": false
-            },
-            {
-              "id": "id_d92xc63fz8e",
-              "name": "Harmonic Generator & Foot Pedal",
-              "qty": "1",
-              "category": "Towers & Energy",
-              "note": "Place pedal on patient left",
-              "checked": false
-            },
-            {
-              "id": "id_v3t98mqfz8e",
-              "name": "Lap Chole Basic Tray",
-              "qty": "1",
-              "category": "Instruments & Trays",
-              "note": "Open on back table",
-              "checked": false
-            }
-          ]
-        },
-        {
           "id": "id_yhx68gjfz8e",
-          "name": "Laparoscopic Appendectomy",
+          "name": "Lap Appy",
           "room": "OR 2",
           "position": "Supine (Left Arm Tucked)",
           "scope": "30° 5mm Laparoscope",
           "prepTime": "10 min setup",
-          "notes": "Tower positioned toward patient right foot. Tuck left arm securely for surgeon standing space.",
+          "notes": "",
           "layout": [
             {
               "id": "id_ddkkiy4fz8e",
@@ -156,9 +37,9 @@
               "id": "id_eeeo57bfz8e",
               "type": "mediaTower",
               "label": "Media Tower",
-              "x": 8,
-              "y": 6,
-              "rotation": 270,
+              "x": 3.64,
+              "y": 3.32,
+              "rotation": 90,
               "armExtended": true,
               "armAngle": 0
             },
@@ -166,25 +47,33 @@
               "id": "id_0xxgt8efz8e",
               "type": "neptune",
               "label": "Neptune",
-              "x": 8,
-              "y": 4,
+              "x": 8.02,
+              "y": 4.24,
               "rotation": 0
             },
             {
               "id": "id_rd4tl74fz8e",
               "type": "bovie",
               "label": "Bovie",
-              "x": 3,
-              "y": 6,
+              "x": 8.06,
+              "y": 5.45,
               "rotation": 0
             },
             {
               "id": "id_or2sgbafz8e",
               "type": "backTable",
               "label": "Back Table",
-              "x": 4,
-              "y": 8,
+              "x": 4.32,
+              "y": 8.82,
               "rotation": 0
+            },
+            {
+              "id": "id_z5zpncbqrgf",
+              "type": "slaveMonitor",
+              "label": "Slave Monitor",
+              "x": 7.48,
+              "y": 3.14,
+              "rotation": 270
             }
           ],
           "checklist": [
@@ -197,16 +86,16 @@
               "checked": false
             },
             {
-              "id": "id_gdnym0wfz8e",
-              "name": "Bovie Grounding Pad & Pencil",
+              "id": "id_6xhk1wus1kd",
+              "name": "Camera Head",
               "qty": "1",
-              "category": "Cords & Disposables",
-              "note": "Standard settings 30/30",
+              "category": "Scopes & Cameras",
+              "note": "",
               "checked": false
             },
             {
-              "id": "id_3q0uw45fz8e",
-              "name": "Lap Appy Instrument Tray",
+              "id": "id_5ma2ty7s8pa",
+              "name": "Chole Tray",
               "qty": "1",
               "category": "Instruments & Trays",
               "note": "",
