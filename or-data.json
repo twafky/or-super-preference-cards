@@ -9,8 +9,8 @@
     "OR 7",
     "OR 8"
   ],
-  "activeDoctorId": "id_0q0o5xpfz8e",
-  "activeSurgeryId": "id_w7n5ycsfz8e",
+  "activeDoctorId": "id_g4x910uhjja",
+  "activeSurgeryId": "id_4tj2k5vhjja",
   "doctors": [
     {
       "id": "id_0q0o5xpfz8e",
@@ -213,6 +213,51 @@
               "checked": false
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "id_g4x910uhjja",
+      "name": "Dr. Fartbutt",
+      "surgeries": [
+        {
+          "id": "id_4tj2k5vhjja",
+          "name": "Lap Appy",
+          "room": "OR 1",
+          "position": "Supine",
+          "scope": "",
+          "prepTime": "15 min setup",
+          "notes": "",
+          "layout": [
+            {
+              "id": "id_2nharmihjja",
+              "type": "orBed",
+              "label": "OR Bed",
+              "x": 5,
+              "y": 3,
+              "rotation": 0
+            },
+            {
+              "id": "id_8buno6mhm08",
+              "type": "slaveMonitor",
+              "label": "Slave Monitor",
+              "x": 5.5,
+              "y": 7.25,
+              "rotation": 0
+            },
+            {
+              "id": "id_3kbv0vci1h0",
+              "type": "custom",
+              "label": "Anesthesia Table",
+              "color": "#ec4899",
+              "w": 2,
+              "h": 2,
+              "x": 4.97,
+              "y": 0.12,
+              "rotation": 0
+            }
+          ],
+          "checklist": []
         }
       ]
     }
